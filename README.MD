@@ -187,3 +187,9 @@ Detailed documentation and architectural decisions can be found in [`DETAILED_RE
 
 ## 👨💻 Author
 **Divya GM**
+
+--------------------------------------------------
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [`LICENSE`](./LICENSE) file for details.
